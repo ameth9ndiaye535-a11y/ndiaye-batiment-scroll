@@ -24,7 +24,7 @@ footer{padding:30px 5vw;border-top:1px solid var(--line);display:flex;justify-co
 <main id="top"><span id="main-content" tabindex="-1"></span>
 <section class="hero"><div class="hero-copy"><div class="eyebrow">Architecture · Design · Construction</div><h1>L’espace<br>devient<br><span class="gold">émotion.</span></h1><p>Entrez dans une résidence contemporaine conçue en 3D. Faites défiler pour découvrir les façades, puis entrez dans la villa et visitez le salon, les chambres et la cuisine.</p><a class="scroll" href="#vision">↓ &nbsp; Explorer le projet</a></div></section>
 <section class="intro" id="vision"><div><div class="eyebrow">Une expérience en volume</div><h2>Un bâtiment.<br>Une histoire.<br><span class="gold">Votre regard.</span></h2></div><p class="copy">Cette résidence est un modèle architectural 3D procédural, construit directement dans le navigateur. Après la découverte des façades, le parcours entre dans une maquette intérieure ouverte pour visiter le salon, deux chambres et la cuisine. Le parcours se pilote au scroll, sans vidéo préenregistrée.</p></section>
-<section class="experience" id="experience"><div class="stage"><canvas id="architecture" aria-label="Modèle 3D interactif d'une villa classique contemporaine avec visite intérieure"></canvas><div class="shade"></div><div class="scene-text"><div class="num" id="sceneNum">01 — VUE AÉRIENNE</div><h2 id="sceneTitle">La résidence<br>prend forme.</h2><p id="sceneDesc">Découvrez les volumes et l'implantation du bâtiment dans son environnement.</p></div><div class="progress" aria-label="Progression de la visite"><i class="active"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="hint" id="hint">FAITES DÉFILER — 01 / 04</div></div></section>
+<section class="experience" id="experience"><div class="stage"><canvas id="architecture" aria-label="Modèle 3D interactif d'une villa classique contemporaine avec visite intérieure"></canvas><div class="shade"></div><div class="scene-text"><div class="num" id="sceneNum">01 — VUE AÉRIENNE</div><h2 id="sceneTitle">La résidence<br>prend forme.</h2><p id="sceneDesc">Découvrez les volumes et l'implantation du bâtiment dans son environnement.</p></div><div class="progress" aria-label="Progression de la visite"><i class="active"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="hint" id="hint">FAITES DÉFILER — 01 / 09</div></div></section>
 <section class="specs" id="details"><div><div class="eyebrow">Détails architecturaux</div><h2>Des lignes pures.<br>Une matière vivante.</h2></div><div class="rows"><div class="row"><span>Structure</span><span>Classique contemporain</span></div><div class="row"><span>Façade</span><span>Pierre claire & enduit minéral</span></div><div class="row"><span>Ouvertures</span><span>Vitrages panoramiques</span></div><div class="row"><span>Extérieurs</span><span>Balcons, jardin & piscine</span></div><div class="row"><span>Modélisation</span><span>Three.js · WebGL</span></div></div></section>
 <section class="end"><div class="eyebrow">NDIAYE DIGITAL</div><h2>La prochaine étape<br>est <span class="gold">votre projet.</span></h2><p>Une expérience architecturale immersive, pensée pour le web.</p><a href="#top">Revoir l'expérience ↑</a></section>
 </main><footer><span>© <span id="year"></span> NDIAYE DIGITAL</span><span>Architecture · Design · Construction</span><a href="#top">Retour en haut ↑</a></footer>
@@ -140,6 +140,8 @@ addTree(-10,-3,1.1);addTree(10,-4,1.2);addTree(-9,8,.85);addTree(9,9,.9);
 /* warm bollard lights along the garden route */
 for(let i=0;i<5;i++){const x=-4+i*2;cube(scene,.13,.72,.13,x,.36,5.5,charcoal);const cap=new THREE.Mesh(new THREE.SphereGeometry(.12,16,12),mat(0xffdba2,.25));cap.position.set(x,.78,5.5);scene.add(cap);const glow=new THREE.PointLight(0xffc77b,.38,3.5);glow.position.set(x,.9,5.5);scene.add(glow)}
 
+const linen=mat(0xd8d0c3,.96), walnut=mat(0x4d3828,.56), brass=mat(0xa98754,.3,.72), stone=mat(0xc9c4b9,.32,.08);
+
 /* MODERN CLASSIC ARCHITECTURE: symmetry, framed openings and refined cornices */
 const classicCream=mat(0xe5dfd2,.78), classicStone=mat(0xc8bba5,.82), classicTrim=mat(0xf0eadf,.62), classicMetal=mat(0x343633,.4,.35), classicShadow=mat(0x777064,.92);
 /* balanced central entrance portico with four understated square columns */
@@ -249,7 +251,6 @@ cube(inside,2.55,.08,.8,4.4,1.24,1.05,wood);
 for(const x of [3.2,5.5]){cube(inside,.45,.8,.45,x,.65,3.75,wood);cube(inside,.55,.08,.55,x,.95,3.75,fabric)}
 
 /* designer interior finishing: timber wall panels, soft lighting, textiles and decor */
-const linen=mat(0xd8d0c3,.96), walnut=mat(0x4d3828,.56), brass=mat(0xa98754,.3,.72), stone=mat(0xc9c4b9,.32,.08);
 cube(inside,3.4,2.6,.08,-3.45,1.62,-4.72,walnut);
 for(let x=-5.0;x<-1.7;x+=.22)cube(inside,.035,2.45,.035,x,1.65,-4.65,brass);
 cube(inside,2.0,.05,1.3,-3.7,.28,2.3,mat(0x756657));
@@ -287,10 +288,10 @@ cube(inside,.05,2.2,2.0,4.35,1.3,-2.55,glass);
 cube(inside,1.3,.8,.55,5.6,.65,-3.9,white);
 cylinder(inside,.28,.28,.48,6.0,.48,-1.3,white);
 
-const target=new THREE.Vector3(0,2.5,0);const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;const cameraEase=reducedMotion?1:.075;let scroll=0,camPos=new THREE.Vector3();
+const target=new THREE.Vector3(0,2.5,0);const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;const cameraEase=reducedMotion?1:.075;let scroll=0;
 function resize(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix()}
 window.addEventListener('resize',resize);
-function render(){const rect=stage.parentElement.getBoundingClientRect(),span=stage.parentElement.offsetHeight-innerHeight;scroll=Math.max(0,Math.min(1,-rect.top/span));let desired,look;
+function render(){const rect=stage.parentElement.getBoundingClientRect(),span=Math.max(1,stage.parentElement.offsetHeight-innerHeight);scroll=Math.max(0,Math.min(1,-rect.top/span));let desired,look;
 const labels=[
 ['01 — VUE AÉRIENNE','La résidence prend forme.','Une première découverte de la composition classique contemporaine et de son jardin paysager.'],
 ['02 — LA FAÇADE','L’élégance des proportions.','Découvrez les encadrements en pierre, les ouvertures généreuses et le rythme symétrique de la façade.'],
