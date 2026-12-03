@@ -45,31 +45,31 @@ function cylinder(parent,r1,r2,h,x,y,z,m){const o=new THREE.Mesh(new THREE.Cylin
 cube(building,2.6,.35,1.8,0,.18,0,dark);
 cube(building,13,.35,9,0,.05,0,mat(0x77776d));
 /* lower and upper architectural masses */
-cube(building,9,3.15,6.5,0,1.8,0,wall);
-cube(building,7.2,2.8,5.6,1.0,4.75,-.15,white);
-cube(building,4.5,.28,6.8,1.1,6.28,-.15,dark);
+cube(building,10,3.15,6.8,0,1.8,0,wall);
+cube(building,8.2,2.8,5.9,0,4.75,-.15,white);
+cube(building,9.2,.28,7.3,0,6.28,-.15,dark);
 /* stone side volume */
-cube(building,2.2,5.7,6.4,-3.15,3.05,0,mat(0xb6ad9d));
+cube(building,2.0,5.7,6.6,-4.0,3.05,0,mat(0xb6ad9d));
 /* horizontal slabs and roof overhangs */
-cube(building,9.7,.22,7.2,0,3.48,0,dark);
-cube(building,8.1,.22,6.4,1,6.22,-.1,dark);
-cube(building,8.7,.18,6.9,1,6.48,-.1,white);
+cube(building,10.5,.22,7.5,0,3.48,0,dark);
+cube(building,9.0,.22,6.8,0,6.22,-.1,dark);
+cube(building,9.6,.18,7.3,0,6.48,-.1,white);
 /* windows: glass panels and slim frames */
 function windowFront(x,y,z,w,h){cube(building,w,h,.09,x,y,z,glass);cube(building,.055,h+.12,.12,x-w/2,y,z+.03,dark);cube(building,.055,h+.12,.12,x+w/2,y,z+.03,dark);cube(building,w+.1,.07,.13,x,y-h/2,z+.03,dark);cube(building,w+.1,.07,.13,x,y+h/2,z+.03,dark)}
 for(let x=-3.05;x<=3.1;x+=2.05){windowFront(x,1.75,3.28,1.35,2.25)}
-for(let x=-1.55;x<=3.2;x+=2.25){windowFront(x,4.75,2.68,1.55,1.95)}
+for(let x of [-2.55,0,2.55]){windowFront(x,4.75,2.68,1.7,1.95)}
 /* side glazing */
 for(let z=-2.1;z<=2.1;z+=2.05){cube(building,.09,2.25,1.35,4.52,1.75,z,glass);cube(building,.12,2.35,.06,4.58,1.75,z-.7,dark);cube(building,.12,2.35,.06,4.58,1.75,z+.7,dark)}
 /* balconies and glass balustrades */
-cube(building,7.8,.18,1.25,1,3.62,3.85,white);
-cube(building,7.8,.08,.08,1,4.18,4.42,gold);
-for(let x=-2.7;x<4.8;x+=.42)cube(building,.035,.52,.045,x,3.91,4.42,glass);
+cube(building,8.4,.18,1.25,0,3.62,3.85,white);
+cube(building,8.4,.08,.08,0,4.18,4.42,gold);
+for(let x=-3.9;x<4.0;x+=.42)cube(building,.035,.52,.045,x,3.91,4.42,glass);
 cube(building,4.8,.16,1.0,1.3,6.35,3.0,white);
 cube(building,4.8,.07,.07,1.3,6.78,3.48,gold);
 for(let x=-.9;x<3.7;x+=.4)cube(building,.03,.4,.04,x,6.56,3.48,glass);
 /* entrance portal */
-cube(building,1.8,2.65,.18,-.6,1.48,3.35,wood);cube(building,1.55,2.4,.06,-.6,1.45,3.47,dark);
-cube(building,.12,2.8,.25,-1.65,1.55,3.42,gold);
+cube(building,1.9,2.65,.18,0,1.48,3.35,wood);cube(building,1.65,2.4,.06,0,1.45,3.47,dark);
+cube(building,.12,2.8,.25,-1.08,1.55,3.42,gold);
 /* pergola */
 for(let x=4.2;x<7.5;x+=.8)cube(building,.12,2.6,.12,x,1.35,-2.7,wood);
 for(let z=-3.8;z<-1.8;z+=.5)cube(building,3.4,.12,.12,5.7,2.7,z,wood);
@@ -86,9 +86,9 @@ for(const x of [-5,5]){cylinder(scene,.055,.07,1.2,x,.55,5,gold);const lamp=new 
 /* HIGH-END ARCHITECTURAL DETAIL PASS */
 const limestone=mat(0xc9c0af,.82), charcoal=mat(0x202321,.42,.28), bronze=mat(0x806747,.34,.62), oak=mat(0x65452e,.58), concrete=mat(0xaaa79e,.9), leaf=mat(0x354536,.92), leafLight=mat(0x61704f,.88), upholstery=mat(0xb9ad9b,.94), marble=mat(0xd8d2c6,.28,.08);
 /* precision stone portal and vertical brise-soleil */
-cube(building,2.65,5.85,.32,-3.05,3.0,3.31,limestone);
-cube(building,.18,5.3,.38,-4.38,3.05,3.42,charcoal);
-for(let x=2.8;x<=4.25;x+=.28){
+cube(building,2.2,5.85,.32,-4.0,3.0,3.31,limestone);
+cube(building,.18,5.3,.38,-5.12,3.05,3.42,charcoal);
+for(let x=3.3;x<=4.5;x+=.28){
  cube(building,.075,2.55,.14,x,1.43,3.43,bronze);
  cube(building,.075,2.55,.14,x,1.43,3.43,oak);
 }
@@ -106,9 +106,9 @@ for(let x of [-1.55,.7,2.95]){
  cube(building,.045,1.85,.12,x,4.75,2.75,charcoal);
 }
 /* floating entry canopy and warm recessed soffit */
-cube(building,3.0,.16,1.55,-.6,2.95,4.0,charcoal);
-cube(building,2.72,.045,1.3,-.6,2.84,4.0,mat(0xd1b98d,.55));
-for(let x of [-1.55,-.75,.05,.85]){const spot=new THREE.PointLight(0xffd7a0,.65,3);spot.position.set(x,2.75,4.1);building.add(spot)}
+cube(building,3.2,.16,1.65,0,2.95,4.0,charcoal);
+cube(building,2.92,.045,1.4,0,2.84,4.0,mat(0xd1b98d,.55));
+for(let x of [-1.0,0,1.0]){const spot=new THREE.PointLight(0xffd7a0,.65,3);spot.position.set(x,2.75,4.1);building.add(spot)}
 /* balcony planters, slim metal handrail and vertical posts */
 cube(building,1.35,.42,.55,-2.2,3.92,3.78,mat(0x4b5140));
 for(let x=-2.75;x<-1.5;x+=.24){const shrub=cylinder(building,.11,.16,.35,x,4.28,3.78,leafLight);shrub.scale.set(1,1.1,1)}
@@ -139,6 +139,43 @@ function addTree(x,z,s=1){
 addTree(-10,-3,1.1);addTree(10,-4,1.2);addTree(-9,8,.85);addTree(9,9,.9);
 /* warm bollard lights along the garden route */
 for(let i=0;i<5;i++){const x=-4+i*2;cube(scene,.13,.72,.13,x,.36,5.5,charcoal);const cap=new THREE.Mesh(new THREE.SphereGeometry(.12,16,12),mat(0xffdba2,.25));cap.position.set(x,.78,5.5);scene.add(cap);const glow=new THREE.PointLight(0xffc77b,.38,3.5);glow.position.set(x,.9,5.5);scene.add(glow)}
+
+/* MODERN CLASSIC ARCHITECTURE: symmetry, framed openings and refined cornices */
+const classicCream=mat(0xe5dfd2,.78), classicStone=mat(0xc8bba5,.82), classicTrim=mat(0xf0eadf,.62), classicMetal=mat(0x343633,.4,.35);
+/* balanced central entrance portico with four understated square columns */
+for(const x of [-1.28,-.43,.43,1.28]){
+ cube(building,.22,2.55,.24,x,1.55,4.08,classicCream);
+ cube(building,.32,.12,.34,x,.28,4.08,classicStone);
+ cube(building,.32,.12,.34,x,2.84,4.08,classicTrim);
+}
+/* classical-modern entrance surround and horizontal entablature */
+cube(building,3.35,.2,.32,0,2.98,4.08,classicTrim);
+cube(building,3.55,.12,.42,0,3.12,4.08,classicStone);
+cube(building,2.25,.12,.22,0,.25,3.72,classicStone);
+/* crisp raised window surrounds and evenly spaced upper-floor bays */
+for(const x of [-2.55,0,2.55]){
+ cube(building,1.95,2.18,.13,x,4.75,2.82,classicTrim);
+ cube(building,1.72,1.94,.15,x,4.75,2.91,glass);
+ cube(building,.07,2.02,.16,x-.86,4.75,2.99,classicMetal);
+ cube(building,.07,2.02,.16,x+.86,4.75,2.99,classicMetal);
+ cube(building,1.84,.08,.18,x,3.77,2.99,classicMetal);
+ cube(building,1.84,.08,.18,x,5.73,2.99,classicMetal);
+}
+/* subtle pilasters, cornice bands and clean parapet silhouette */
+for(const x of [-4.65,-3.9,3.9,4.65]){
+ cube(building,.12,5.35,.16,x,3.0,3.42,classicTrim);
+}
+cube(building,9.8,.16,.34,0,6.62,3.25,classicTrim);
+cube(building,9.5,.12,.28,0,6.76,3.18,classicStone);
+cube(building,10.0,.12,.35,0,3.55,3.52,classicTrim);
+/* balanced balcony balustrade with dark fine metal details */
+cube(building,8.1,.1,.12,0,4.18,4.42,classicMetal);
+for(let x=-3.85;x<=3.85;x+=.48)cube(building,.035,.48,.045,x,3.9,4.42,classicMetal);
+/* warm recessed facade sconces */
+for(const x of [-4.4,-2.1,2.1,4.4]){
+ cube(building,.12,.28,.12,x,2.15,3.57,classicMetal);
+ const sconce=new THREE.PointLight(0xffd6a0,.42,2.6);sconce.position.set(x,2.15,3.8);building.add(sconce);
+}
 
 /* Interior cutaway: an open-front 3D floor plan for an unobstructed virtual visit */
 const inside=new THREE.Group();inside.position.set(0,0,0);inside.visible=false;scene.add(inside);
