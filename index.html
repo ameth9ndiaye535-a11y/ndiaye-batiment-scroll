@@ -11,7 +11,7 @@
 header{position:fixed;z-index:10;inset:0 0 auto;padding:22px 5vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid transparent;transition:.3s}header.scrolled{background:#080808d9;backdrop-filter:blur(14px);border-color:var(--line)}.brand{font-size:13px;font-weight:700;letter-spacing:.22em}.brand span,.gold{color:var(--gold)}nav{display:flex;gap:30px;font-size:10px;letter-spacing:.17em;text-transform:uppercase}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px}
 .hero{height:100svh;min-height:620px;position:relative;display:flex;align-items:end;padding:0 9vw 11vh;overflow:hidden;background:radial-gradient(ellipse at 72% 34%,#766c58 0,#292720 34%,#090909 76%)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090909c9,transparent 90%),linear-gradient(0deg,#090909,transparent 55%)}.hero-copy{position:relative;z-index:2;max-width:800px}.eyebrow{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}h1{font:clamp(58px,9vw,130px)/.94 var(--serif);font-weight:500;letter-spacing:-.05em;margin:25px 0}.hero p{max-width:440px;color:#d0cbc1;line-height:1.9;font-size:14px}.scroll{margin-top:30px;color:var(--gold);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 .intro{padding:120px 10vw;display:grid;grid-template-columns:1fr 1fr;gap:10vw}.intro h2,.section-title{font:clamp(38px,5vw,68px)/1.08 var(--serif);font-weight:500;margin:18px 0}.intro p,.copy{color:var(--muted);font-size:14px;line-height:2}
-.experience{height:600vh;position:relative}.stage{position:sticky;top:0;height:100svh;min-height:570px;background:#111;overflow:hidden}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#050505c9,transparent 75%),linear-gradient(0deg,#0505059c,transparent 55%)}.scene-text{position:absolute;z-index:2;left:9vw;bottom:15%;max-width:470px;pointer-events:none}.scene-text .num{font-size:10px;letter-spacing:.24em;color:var(--gold)}.scene-text h2{font:clamp(42px,6vw,78px)/1 var(--serif);font-weight:500;margin:18px 0}.scene-text p{max-width:390px;color:#d4d0c7;font-size:13px;line-height:1.8}.progress{position:absolute;right:5vw;top:50%;transform:translateY(-50%);display:grid;gap:13px;z-index:3}.progress i{width:3px;height:28px;background:#ffffff55}.progress i.active{height:46px;background:var(--gold)}.hint{position:absolute;right:5vw;bottom:35px;font-size:9px;letter-spacing:.2em;color:#ddd}
+.experience{height:600vh;position:relative}.stage{position:sticky;top:0;height:100svh;min-height:570px;background:#111;overflow:hidden}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#050505c9,transparent 75%),linear-gradient(0deg,#0505059c,transparent 55%)}.scene-text{position:absolute;z-index:2;left:9vw;bottom:15%;max-width:470px;pointer-events:none}.scene-text .num{font-size:10px;letter-spacing:.24em;color:var(--gold)}.scene-text h2{font:clamp(42px,6vw,78px)/1 var(--serif);font-weight:500;margin:18px 0}.scene-text p{max-width:390px;color:#d4d0c7;font-size:13px;line-height:1.8}.progress{position:absolute;right:5vw;top:50%;transform:translateY(-50%);display:grid;gap:13px;z-index:3}.progress i{width:3px;height:17px;background:#ffffff55;transition:height .25s,background .25s}.progress i.active{height:30px;background:var(--gold)}.hint{position:absolute;right:5vw;bottom:35px;font-size:9px;letter-spacing:.2em;color:#ddd}
 .specs{padding:130px 10vw;display:grid;grid-template-columns:1fr 1fr;gap:10vw;background:#11110f}.specs h2{font:clamp(38px,5vw,65px)/1.08 var(--serif);font-weight:500}.rows{border-top:1px solid var(--line)}.row{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:12px}.row span:first-child{color:var(--muted)}
 .end{min-height:70vh;display:grid;place-content:center;text-align:center;padding:100px 8vw;background:radial-gradient(ellipse at center,#332c20,#090909 65%)}.end h2{font:clamp(48px,8vw,100px)/.98 var(--serif);font-weight:500;margin:25px auto;max-width:900px}.end p{color:var(--muted);line-height:1.8}.end a{display:inline-block;margin-top:22px;border:1px solid var(--gold);padding:18px 30px;color:var(--gold);transition:.3s;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 footer{padding:30px 5vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
@@ -24,8 +24,8 @@ footer{padding:30px 5vw;border-top:1px solid var(--line);display:flex;justify-co
 <main id="top">
 <section class="hero"><div class="hero-copy"><div class="eyebrow">Architecture · Design · Construction</div><h1>L’espace<br>devient<br><span class="gold">émotion.</span></h1><p>Entrez dans une résidence contemporaine conçue en 3D. Faites défiler pour découvrir les façades, puis entrez dans la villa et visitez le salon, les chambres et la cuisine.</p><a class="scroll" href="#vision">↓ &nbsp; Explorer le projet</a></div></section>
 <section class="intro" id="vision"><div><div class="eyebrow">Une expérience en volume</div><h2>Un bâtiment.<br>Une histoire.<br><span class="gold">Votre regard.</span></h2></div><p class="copy">Cette résidence est un modèle architectural 3D procédural, construit directement dans le navigateur. Après la découverte des façades, le parcours entre dans une maquette intérieure ouverte pour visiter le salon, deux chambres et la cuisine. Le parcours se pilote au scroll, sans vidéo préenregistrée.</p></section>
-<section class="experience" id="experience"><div class="stage"><canvas id="architecture" aria-label="Modèle 3D interactif d'une résidence contemporaine"></canvas><div class="shade"></div><div class="scene-text"><div class="num" id="sceneNum">01 — VUE AÉRIENNE</div><h2 id="sceneTitle">La résidence<br>prend forme.</h2><p id="sceneDesc">Découvrez les volumes et l'implantation du bâtiment dans son environnement.</p></div><div class="progress"><i class="active"></i><i></i><i></i><i></i></div><div class="hint" id="hint">FAITES DÉFILER — 01 / 04</div></div></section>
-<section class="specs" id="details"><div><div class="eyebrow">Détails architecturaux</div><h2>Des lignes pures.<br>Une matière vivante.</h2></div><div class="rows"><div class="row"><span>Structure</span><span>Volumes contemporains</span></div><div class="row"><span>Façade</span><span>Pierre claire & enduit minéral</span></div><div class="row"><span>Ouvertures</span><span>Vitrages panoramiques</span></div><div class="row"><span>Extérieurs</span><span>Balcons, jardin & piscine</span></div><div class="row"><span>Modélisation</span><span>Three.js · WebGL</span></div></div></section>
+<section class="experience" id="experience"><div class="stage"><canvas id="architecture" aria-label="Modèle 3D interactif d'une villa classique contemporaine avec visite intérieure"></canvas><div class="shade"></div><div class="scene-text"><div class="num" id="sceneNum">01 — VUE AÉRIENNE</div><h2 id="sceneTitle">La résidence<br>prend forme.</h2><p id="sceneDesc">Découvrez les volumes et l'implantation du bâtiment dans son environnement.</p></div><div class="progress" aria-label="Progression de la visite"><i class="active"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="hint" id="hint">FAITES DÉFILER — 01 / 04</div></div></section>
+<section class="specs" id="details"><div><div class="eyebrow">Détails architecturaux</div><h2>Des lignes pures.<br>Une matière vivante.</h2></div><div class="rows"><div class="row"><span>Structure</span><span>Classique contemporain</span></div><div class="row"><span>Façade</span><span>Pierre claire & enduit minéral</span></div><div class="row"><span>Ouvertures</span><span>Vitrages panoramiques</span></div><div class="row"><span>Extérieurs</span><span>Balcons, jardin & piscine</span></div><div class="row"><span>Modélisation</span><span>Three.js · WebGL</span></div></div></section>
 <section class="end"><div class="eyebrow">NDIAYE DIGITAL</div><h2>La prochaine étape<br>est <span class="gold">votre projet.</span></h2><p>Une expérience architecturale immersive, pensée pour le web.</p><a href="#top">Revoir l'expérience ↑</a></section>
 </main><footer><span>© <span id="year"></span> NDIAYE DIGITAL</span><span>Architecture · Design · Construction</span><a href="#top">Retour en haut ↑</a></footer>
 <script type="module">
@@ -56,7 +56,7 @@ cube(building,9.0,.22,6.8,0,6.22,-.1,dark);
 cube(building,9.6,.18,7.3,0,6.48,-.1,white);
 /* windows: glass panels and slim frames */
 function windowFront(x,y,z,w,h){cube(building,w,h,.09,x,y,z,glass);cube(building,.055,h+.12,.12,x-w/2,y,z+.03,dark);cube(building,.055,h+.12,.12,x+w/2,y,z+.03,dark);cube(building,w+.1,.07,.13,x,y-h/2,z+.03,dark);cube(building,w+.1,.07,.13,x,y+h/2,z+.03,dark)}
-for(let x=-3.05;x<=3.1;x+=2.05){windowFront(x,1.75,3.28,1.35,2.25)}
+for(const x of [-3.25,3.25]){windowFront(x,1.75,3.28,1.55,2.25)}
 for(let x of [-2.55,0,2.55]){windowFront(x,4.75,2.68,1.7,1.95)}
 /* side glazing */
 for(let z=-2.1;z<=2.1;z+=2.05){cube(building,.09,2.25,1.35,4.52,1.75,z,glass);cube(building,.12,2.35,.06,4.58,1.75,z-.7,dark);cube(building,.12,2.35,.06,4.58,1.75,z+.7,dark)}
@@ -96,9 +96,9 @@ for(let x=3.3;x<=4.5;x+=.28){
 for(let y of [3.62,6.2])cube(building,9.15,.045,.04,0,y,3.58,charcoal);
 for(let x of [-3.95,-1.9,.15,2.2,4.25])cube(building,.035,2.6,.045,x,1.78,3.39,bronze);
 /* deeper window reveals, sill details and mullions */
-for(let x of [-3.05,-1,1.05,3.1]){
- cube(building,1.5,.09,.22,x,.58,3.39,limestone);
- cube(building,1.5,.07,.22,x,2.93,3.39,limestone);
+for(let x of [-3.25,3.25]){
+ cube(building,1.7,.09,.22,x,.58,3.39,limestone);
+ cube(building,1.7,.07,.22,x,2.93,3.39,limestone);
  cube(building,.045,2.3,.12,x,1.75,3.43,charcoal);
 }
 for(let x of [-1.55,.7,2.95]){
@@ -141,17 +141,25 @@ addTree(-10,-3,1.1);addTree(10,-4,1.2);addTree(-9,8,.85);addTree(9,9,.9);
 for(let i=0;i<5;i++){const x=-4+i*2;cube(scene,.13,.72,.13,x,.36,5.5,charcoal);const cap=new THREE.Mesh(new THREE.SphereGeometry(.12,16,12),mat(0xffdba2,.25));cap.position.set(x,.78,5.5);scene.add(cap);const glow=new THREE.PointLight(0xffc77b,.38,3.5);glow.position.set(x,.9,5.5);scene.add(glow)}
 
 /* MODERN CLASSIC ARCHITECTURE: symmetry, framed openings and refined cornices */
-const classicCream=mat(0xe5dfd2,.78), classicStone=mat(0xc8bba5,.82), classicTrim=mat(0xf0eadf,.62), classicMetal=mat(0x343633,.4,.35);
+const classicCream=mat(0xe5dfd2,.78), classicStone=mat(0xc8bba5,.82), classicTrim=mat(0xf0eadf,.62), classicMetal=mat(0x343633,.4,.35), classicShadow=mat(0x777064,.92);
 /* balanced central entrance portico with four understated square columns */
-for(const x of [-1.28,-.43,.43,1.28]){
+for(const x of [-1.42,1.42]){
  cube(building,.22,2.55,.24,x,1.55,4.08,classicCream);
  cube(building,.32,.12,.34,x,.28,4.08,classicStone);
  cube(building,.32,.12,.34,x,2.84,4.08,classicTrim);
 }
 /* classical-modern entrance surround and horizontal entablature */
-cube(building,3.35,.2,.32,0,2.98,4.08,classicTrim);
-cube(building,3.55,.12,.42,0,3.12,4.08,classicStone);
-cube(building,2.25,.12,.22,0,.25,3.72,classicStone);
+cube(building,3.55,.2,.42,0,2.98,4.08,classicTrim);
+cube(building,3.78,.12,.48,0,3.12,4.08,classicStone);
+cube(building,2.35,.12,.28,0,.25,3.72,classicStone);
+/* double-leaf entrance door, recessed panels and understated brass pulls */
+cube(building,.78,2.12,.035,-.43,1.45,3.515,wood);
+cube(building,.78,2.12,.035,.43,1.45,3.515,wood);
+for(const x of [-.43,.43]){
+ cube(building,.58,1.82,.025,x,1.45,3.54,walnut);
+ cube(building,.48,1.68,.02,x,1.45,3.56,wood);
+ cylinder(building,.025,.025,.28,x+(x<0?.26:-.26),1.45,3.59,brass);
+}
 /* crisp raised window surrounds and evenly spaced upper-floor bays */
 for(const x of [-2.55,0,2.55]){
  cube(building,1.95,2.18,.13,x,4.75,2.82,classicTrim);
@@ -168,6 +176,14 @@ for(const x of [-4.65,-3.9,3.9,4.65]){
 cube(building,9.8,.16,.34,0,6.62,3.25,classicTrim);
 cube(building,9.5,.12,.28,0,6.76,3.18,classicStone);
 cube(building,10.0,.12,.35,0,3.55,3.52,classicTrim);
+/* continuous stone plinth and fine horizontal joints at ground level */
+cube(building,10.15,.22,.22,0,.23,3.48,classicStone);
+for(const x of [-4.7,-2.35,0,2.35,4.7])cube(building,.018,.1,.025,x,.23,3.61,classicShadow);
+/* deep window reveals give the pale facade real architectural shadow */
+for(const x of [-3.25,3.25]){
+ cube(building,1.78,.11,.2,x,.56,3.42,classicTrim);
+ cube(building,1.78,.11,.2,x,2.94,3.42,classicTrim);
+}
 /* balanced balcony balustrade with dark fine metal details */
 cube(building,8.1,.1,.12,0,4.18,4.42,classicMetal);
 for(let x=-3.85;x<=3.85;x+=.48)cube(building,.035,.48,.045,x,3.9,4.42,classicMetal);
@@ -267,10 +283,10 @@ function resize(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSiz
 window.addEventListener('resize',resize);
 function render(){const rect=stage.parentElement.getBoundingClientRect(),span=stage.parentElement.offsetHeight-innerHeight;scroll=Math.max(0,Math.min(1,-rect.top/span));let desired,look;
 const labels=[
-['01 — VUE AÉRIENNE','La résidence prend forme.','Découvrez les volumes et l’implantation du bâtiment dans son environnement.'],
-['02 — LA FAÇADE','Des lignes qui s’affirment.','Approchez la façade, les balcons et les grandes ouvertures vitrées.'],
-['03 — LES MATIÈRES','La lumière traverse les espaces.','Observez les proportions, les textures et les détails de construction.'],
-['04 — L’ENTRÉE','Le seuil de la maison.','La visite quitte l’extérieur et se prépare à entrer dans la résidence.'],
+['01 — VUE AÉRIENNE','La résidence prend forme.','Une première découverte de la composition classique contemporaine et de son jardin paysager.'],
+['02 — LA FAÇADE','L’élégance des proportions.','Découvrez les encadrements en pierre, les ouvertures généreuses et le rythme symétrique de la façade.'],
+['03 — LES MATIÈRES','La noblesse des détails.','Pierre claire, enduit minéral, menuiseries sombres et lumière chaude composent une signature intemporelle.'],
+['04 — L’ENTRÉE','Une entrée majestueuse.','Un porche à colonnes sobres encadre une porte double en bois et la lumière du vestibule.'],
 ['05 — LE SALON','Bienvenue chez vous.','Découvrez le séjour, son canapé, son tapis et son espace de détente.'],
 ['06 — CHAMBRE 1','Une suite au calme.','Entrez dans la première chambre et découvrez le lit et son mobilier.'],
 ['07 — CHAMBRE 2','Un autre espace nuit.','Visitez la deuxième chambre, aménagée dans le même esprit contemporain.'],
@@ -298,7 +314,7 @@ if(scroll<.5){
 }
 building.visible=scroll<.5;inside.visible=scroll>=.5;
 camera.position.lerp(desired,cameraEase);target.lerp(look,cameraEase);camera.lookAt(target);
-const label=labels[idx];document.querySelector('#sceneNum').textContent=label[0];document.querySelector('#sceneTitle').textContent=label[1];document.querySelector('#sceneDesc').textContent=label[2];document.querySelector('#hint').textContent='FAITES DÉFILER — '+String(idx+1).padStart(2,'0')+' / 09';document.querySelectorAll('.progress i').forEach((e,i)=>e.classList.toggle('active',i===Math.min(3,Math.floor(idx/2.25))));renderer.render(scene,camera);requestAnimationFrame(render)}
+const label=labels[idx];document.querySelector('#sceneNum').textContent=label[0];document.querySelector('#sceneTitle').textContent=label[1];document.querySelector('#sceneDesc').textContent=label[2];document.querySelector('#hint').textContent='FAITES DÉFILER — '+String(idx+1).padStart(2,'0')+' / 09';document.querySelectorAll('.progress i').forEach((e,i)=>e.classList.toggle('active',i===idx));renderer.render(scene,camera);requestAnimationFrame(render)}
 requestAnimationFrame(render);
 document.querySelector('#menu').addEventListener('click',()=>document.querySelector('#nav').classList.toggle('open'));document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('#nav').classList.remove('open')));document.querySelector('#year').textContent=new Date().getFullYear();window.addEventListener('scroll',()=>document.querySelector('#header').classList.toggle('scrolled',scrollY>40),{passive:true});
 </script>
