@@ -11,19 +11,19 @@
 header{position:fixed;z-index:10;inset:0 0 auto;padding:22px 5vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid transparent;transition:.3s}header.scrolled{background:#080808d9;backdrop-filter:blur(14px);border-color:var(--line)}.brand{font-size:13px;font-weight:700;letter-spacing:.22em}.brand span,.gold{color:var(--gold)}nav{display:flex;gap:30px;font-size:10px;letter-spacing:.17em;text-transform:uppercase}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px}
 .hero{height:100svh;min-height:620px;position:relative;display:flex;align-items:end;padding:0 9vw 11vh;overflow:hidden;background:radial-gradient(ellipse at 70% 35%,#514b3c 0,#1b1a17 35%,#090909 76%)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090909c9,transparent 90%),linear-gradient(0deg,#090909,transparent 55%)}.hero-copy{position:relative;z-index:2;max-width:800px}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}h1{font:clamp(58px,9vw,130px)/.94 var(--serif);font-weight:500;letter-spacing:-.05em;margin:25px 0}.hero p{max-width:440px;color:#d0cbc1;line-height:1.9;font-size:14px}.scroll{margin-top:30px;color:var(--gold);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 .intro{padding:120px 10vw;display:grid;grid-template-columns:1fr 1fr;gap:10vw}.intro h2,.section-title{font:clamp(38px,5vw,68px)/1.08 var(--serif);font-weight:500;margin:18px 0}.intro p,.copy{color:var(--muted);font-size:14px;line-height:2}
-.experience{height:430vh;position:relative}.stage{position:sticky;top:0;height:100svh;min-height:570px;background:#111;overflow:hidden}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#050505c9,transparent 75%),linear-gradient(0deg,#0505059c,transparent 55%)}.scene-text{position:absolute;z-index:2;left:9vw;bottom:15%;max-width:470px;pointer-events:none}.scene-text .num{font-size:10px;letter-spacing:.24em;color:var(--gold)}.scene-text h2{font:clamp(42px,6vw,78px)/1 var(--serif);font-weight:500;margin:18px 0}.scene-text p{max-width:390px;color:#d4d0c7;font-size:13px;line-height:1.8}.progress{position:absolute;right:5vw;top:50%;transform:translateY(-50%);display:grid;gap:13px;z-index:3}.progress i{width:3px;height:28px;background:#ffffff55}.progress i.active{height:46px;background:var(--gold)}.hint{position:absolute;right:5vw;bottom:35px;font-size:9px;letter-spacing:.2em;color:#ddd}
+.experience{height:600vh;position:relative}.stage{position:sticky;top:0;height:100svh;min-height:570px;background:#111;overflow:hidden}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#050505c9,transparent 75%),linear-gradient(0deg,#0505059c,transparent 55%)}.scene-text{position:absolute;z-index:2;left:9vw;bottom:15%;max-width:470px;pointer-events:none}.scene-text .num{font-size:10px;letter-spacing:.24em;color:var(--gold)}.scene-text h2{font:clamp(42px,6vw,78px)/1 var(--serif);font-weight:500;margin:18px 0}.scene-text p{max-width:390px;color:#d4d0c7;font-size:13px;line-height:1.8}.progress{position:absolute;right:5vw;top:50%;transform:translateY(-50%);display:grid;gap:13px;z-index:3}.progress i{width:3px;height:28px;background:#ffffff55}.progress i.active{height:46px;background:var(--gold)}.hint{position:absolute;right:5vw;bottom:35px;font-size:9px;letter-spacing:.2em;color:#ddd}
 .specs{padding:130px 10vw;display:grid;grid-template-columns:1fr 1fr;gap:10vw;background:#11110f}.specs h2{font:clamp(38px,5vw,65px)/1.08 var(--serif);font-weight:500}.rows{border-top:1px solid var(--line)}.row{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:12px}.row span:first-child{color:var(--muted)}
 .end{min-height:70vh;display:grid;place-content:center;text-align:center;padding:100px 8vw;background:radial-gradient(ellipse at center,#332c20,#090909 65%)}.end h2{font:clamp(48px,8vw,100px)/.98 var(--serif);font-weight:500;margin:25px auto;max-width:900px}.end p{color:var(--muted);line-height:1.8}.end a{display:inline-block;margin-top:22px;border:1px solid var(--gold);padding:17px 25px;color:var(--gold);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 footer{padding:26px 5vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
-@media(max-width:700px){header{padding:18px 6vw}.menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;padding:22px 6vw;background:#090909;flex-direction:column}nav.open{display:flex}.hero{padding:0 7vw 12vh}.intro,.specs{grid-template-columns:1fr;gap:25px;padding:90px 7vw}.experience{height:360vh}.stage{min-height:540px}.scene-text{left:7vw;right:17vw;bottom:13%}.progress{right:6vw}.hint{right:7vw}.end{padding:90px 7vw}footer{padding:24px 6vw;flex-wrap:wrap}}
+@media(max-width:700px){header{padding:18px 6vw}.menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;padding:22px 6vw;background:#090909;flex-direction:column}nav.open{display:flex}.hero{padding:0 7vw 12vh}.intro,.specs{grid-template-columns:1fr;gap:25px;padding:90px 7vw}.experience{height:520vh}.stage{min-height:540px}.scene-text{left:7vw;right:17vw;bottom:13%}.progress{right:6vw}.hint{right:7vw}.end{padding:90px 7vw}footer{padding:24px 6vw;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header id="header"><a class="brand" href="#top">NDIAYE <span>DIGITAL</span></a><button class="menu" id="menu">MENU</button><nav id="nav"><a href="#vision">Vision</a><a href="#experience">Expérience 3D</a><a href="#details">Architecture</a></nav></header>
 <main id="top">
-<section class="hero"><div class="hero-copy"><div class="eyebrow">Architecture · Design · Construction</div><h1>L’espace<br>devient<br><span class="gold">émotion.</span></h1><p>Entrez dans une résidence contemporaine conçue en 3D. Faites défiler pour tourner autour du bâtiment, découvrir ses façades et approcher son entrée.</p><a class="scroll" href="#vision">↓ &nbsp; Explorer le projet</a></div></section>
-<section class="intro" id="vision"><div><div class="eyebrow">Une expérience en volume</div><h2>Un bâtiment.<br>Une histoire.<br><span class="gold">Votre regard.</span></h2></div><p class="copy">Cette résidence est un modèle architectural 3D procédural, construit directement dans le navigateur. Les volumes, les niveaux, les baies vitrées, les balcons, la toiture, les aménagements extérieurs et la piscine sont modélisés en géométrie 3D. Le parcours se pilote au scroll, sans vidéo préenregistrée.</p></section>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">Architecture · Design · Construction</div><h1>L’espace<br>devient<br><span class="gold">émotion.</span></h1><p>Entrez dans une résidence contemporaine conçue en 3D. Faites défiler pour découvrir les façades, puis entrez dans la villa et visitez le salon, les chambres et la cuisine.</p><a class="scroll" href="#vision">↓ &nbsp; Explorer le projet</a></div></section>
+<section class="intro" id="vision"><div><div class="eyebrow">Une expérience en volume</div><h2>Un bâtiment.<br>Une histoire.<br><span class="gold">Votre regard.</span></h2></div><p class="copy">Cette résidence est un modèle architectural 3D procédural, construit directement dans le navigateur. Après la découverte des façades, le parcours entre dans une maquette intérieure ouverte pour visiter le salon, deux chambres et la cuisine. Le parcours se pilote au scroll, sans vidéo préenregistrée.</p></section>
 <section class="experience" id="experience"><div class="stage"><canvas id="architecture" aria-label="Modèle 3D interactif d'une résidence contemporaine"></canvas><div class="shade"></div><div class="scene-text"><div class="num" id="sceneNum">01 — VUE AÉRIENNE</div><h2 id="sceneTitle">La résidence<br>prend forme.</h2><p id="sceneDesc">Découvrez les volumes et l'implantation du bâtiment dans son environnement.</p></div><div class="progress"><i class="active"></i><i></i><i></i><i></i></div><div class="hint" id="hint">FAITES DÉFILER — 01 / 04</div></div></section>
 <section class="specs" id="details"><div><div class="eyebrow">Détails architecturaux</div><h2>Des lignes pures.<br>Une matière vivante.</h2></div><div class="rows"><div class="row"><span>Structure</span><span>Volumes contemporains</span></div><div class="row"><span>Façade</span><span>Pierre claire & enduit minéral</span></div><div class="row"><span>Ouvertures</span><span>Vitrages panoramiques</span></div><div class="row"><span>Extérieurs</span><span>Balcons, jardin & piscine</span></div><div class="row"><span>Modélisation</span><span>Three.js · WebGL</span></div></div></section>
 <section class="end"><div class="eyebrow">NDIAYE DIGITAL</div><h2>La prochaine étape<br>est <span class="gold">votre projet.</span></h2><p>Une expérience architecturale immersive, pensée pour le web.</p><a href="#top">Revoir l'expérience ↑</a></section>
@@ -81,15 +81,93 @@ cube(scene,6.3,.1,.12,0,.08,6.55,white);cube(scene,6.3,.1,.12,0,.08,9.85,white);
 for(let x=-8;x<=8;x+=3.2){cylinder(scene,.7,.8,1.6,x,.65,-7,mat(0x554b3d));cylinder(scene,.85,.85,.35,x,1.55,-7,grass);for(let a=0;a<7;a++){const leaf=cylinder(scene,.1,.02,1.5,x+Math.cos(a)*.45,2.15,-7+Math.sin(a)*.45,grass);leaf.rotation.z=Math.cos(a)*.55;leaf.rotation.x=Math.sin(a)*.55}}
 /* garden lights */
 for(const x of [-5,5]){cylinder(scene,.055,.07,1.2,x,.55,5,gold);const lamp=new THREE.PointLight(0xffd89a,1.2,5);lamp.position.set(x,1.3,5);scene.add(lamp)}
+
+/* Interior cutaway: an open-front 3D floor plan for an unobstructed virtual visit */
+const inside=new THREE.Group();inside.position.x=30;scene.add(inside);
+const floorMat=mat(0xb9ad99), interiorWall=mat(0xe6dfd1), tile=mat(0x8d918d), sofaMat=mat(0x77766f), fabric=mat(0xd2c8b7), bedMat=mat(0xe8e0d4), woodFloor=mat(0x805f42);
+cube(inside,14,.28,10,0,0,0,floorMat);
+cube(inside,13.8,.06,9.8,0,.17,0,woodFloor);
+/* rear wall and side returns; the front remains open like a dollhouse */
+cube(inside,14,3.2,.22,0,1.8,-4.9,interiorWall);
+cube(inside,.22,3.2,10,-6.9,1.8,0,interiorWall);
+cube(inside,.22,3.2,10,6.9,1.8,0,interiorWall);
+/* room partitions */
+cube(inside,.16,2.8,4.6,-.1,1.55,-2.45,interiorWall);
+cube(inside,6.8,2.8,.16,3.45,1.55,-.2,interiorWall);
+cube(inside,3.4,2.8,.16,-5.15,1.55,-.2,interiorWall);
+cube(inside,3.3,2.8,.16,5.15,1.55,-.2,interiorWall);
+/* warm interior lighting */
+const warm=new THREE.PointLight(0xffd9a3,18,22);warm.position.set(0,3.1,1);inside.add(warm);
+for(const p of [[-4.7,2.8,-3.7],[4.8,2.8,-3.7],[-4.7,2.8,2.5],[4.8,2.8,2.5]]){const l=new THREE.PointLight(0xffe5bf,8,9);l.position.set(p[0],p[1],p[2]);inside.add(l)}
+/* living room: rug, sectional sofa, coffee table and media console */
+cube(inside,5.3,.06,3.5,-3.45,.22,2.25,mat(0x9b8d79));
+cube(inside,3.5,.65,1.0,-4.15,.62,3.05,sofaMat);
+cube(inside,1.0,.65,2.2,-5.35,.62,2.25,sofaMat);
+cube(inside,3.3,.22,.82,-3.9,.98,3.08,fabric);
+cube(inside,1.25,.42,.8,-2.8,.48,1.1,wood);
+cylinder(inside,.055,.055,.35,-2.8,.75,1.1,gold);
+cube(inside,3.2,1.25,.18,-3.4,1.05,-.05,dark);
+cube(inside,2.6,.12,.55,-3.4,.48,.25,wood);
+/* bedroom one */
+cube(inside,4.6,.05,3.7,-3.45,.22,-2.45,mat(0xaaa092));
+cube(inside,2.5,.42,2.9,-3.5,.55,-2.45,bedMat);
+cube(inside,2.7,1.15,.18,-3.5,.9,-4.45,wood);
+for(const x of [-4.25,-2.75])cube(inside,.8,.18,.55,x,.88,-3.65,fabric);
+cube(inside,.65,.65,.65,-5.65,.55,-3.9,wood);
+/* bedroom two */
+cube(inside,4.5,.05,3.7,3.4,.22,-2.45,mat(0xaaa092));
+cube(inside,2.5,.42,2.9,3.45,.55,-2.45,bedMat);
+cube(inside,2.7,1.15,.18,3.45,.9,-4.45,wood);
+for(const x of [2.7,4.2])cube(inside,.8,.18,.55,x,.88,-3.65,fabric);
+cube(inside,.65,.65,.65,5.65,.55,-3.9,wood);
+/* kitchen and dining corner */
+cube(inside,5.2,.12,1.0,3.45,.55,2.75,wood);
+cube(inside,5.2,.08,1.0,3.45,.66,2.75,white);
+for(const x of [1.5,3.4,5.3])cube(inside,.06,.5,.75,x,.9,-4.55,dark);
+cube(inside,2.4,.9,.7,4.4,.75,1.05,white);
+cube(inside,2.55,.08,.8,4.4,1.24,1.05,wood);
+for(const x of [3.2,5.5]){cube(inside,.45,.8,.45,x,.65,3.75,wood);cube(inside,.55,.08,.55,x,.95,3.75,fabric)}
+/* bathroom corner with shower glass and vanity */
+cube(inside,2.4,.04,2.2,5.55,.23,-2.55,tile);
+cube(inside,.05,2.2,2.0,4.35,1.3,-2.55,glass);
+cube(inside,1.3,.8,.55,5.6,.65,-3.9,white);
+cylinder(inside,.28,.28,.48,6.0,.48,-1.3,white);
+
 const target=new THREE.Vector3(0,2.5,0);const smooth=(a,b,t)=>a+(b-a)*t;let scroll=0,camPos=new THREE.Vector3();
 function resize(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix()}
 window.addEventListener('resize',resize);
-function render(){const rect=stage.parentElement.getBoundingClientRect(),span=stage.parentElement.offsetHeight-innerHeight;scroll=Math.max(0,Math.min(1,-rect.top/span));let angle,rad,y;
-if(scroll<.34){const t=scroll/.34;angle=1.05+t*2.2;rad=23-t*3;y=15-t*4}
-else if(scroll<.68){const t=(scroll-.34)/.34;angle=3.25+t*1.65;rad=20-t*4;y=11-t*3}
-else{const t=(scroll-.68)/.32;angle=4.9+t*.48;rad=16-t*5;y=8-t*3}
-const desired=new THREE.Vector3(Math.cos(angle)*rad,y,Math.sin(angle)*rad);camera.position.lerp(desired,.075);camera.lookAt(target);
-const idx=Math.min(3,Math.floor(scroll*4));const labels=[['01 — VUE AÉRIENNE','La résidence prend forme.','Découvrez les volumes et l’implantation du bâtiment dans son environnement.'],['02 — LA FAÇADE','Des lignes qui s’affirment.','Approchez la façade, les balcons et les grandes ouvertures vitrées.'],['03 — LES MATIÈRES','La lumière traverse les espaces.','Observez les proportions, les textures et les détails de construction.'],['04 — L’ENTRÉE','Entrez dans le projet.','La caméra se rapproche de l’entrée et révèle les aménagements extérieurs.']][idx];document.querySelector('#sceneNum').textContent=labels[0];document.querySelector('#sceneTitle').textContent=labels[1];document.querySelector('#sceneDesc').textContent=labels[2];document.querySelector('#hint').textContent='FAITES DÉFILER — 0'+(idx+1)+' / 04';document.querySelectorAll('.progress i').forEach((e,i)=>e.classList.toggle('active',i===idx));renderer.render(scene,camera);requestAnimationFrame(render)}
+function render(){const rect=stage.parentElement.getBoundingClientRect(),span=stage.parentElement.offsetHeight-innerHeight;scroll=Math.max(0,Math.min(1,-rect.top/span));let desired,look;
+const labels=[
+['01 — VUE AÉRIENNE','La résidence prend forme.','Découvrez les volumes et l’implantation du bâtiment dans son environnement.'],
+['02 — LA FAÇADE','Des lignes qui s’affirment.','Approchez la façade, les balcons et les grandes ouvertures vitrées.'],
+['03 — LES MATIÈRES','La lumière traverse les espaces.','Observez les proportions, les textures et les détails de construction.'],
+['04 — L’ENTRÉE','Le seuil de la maison.','La visite quitte l’extérieur et se prépare à entrer dans la résidence.'],
+['05 — LE SALON','Bienvenue chez vous.','Découvrez le séjour, son canapé, son tapis et son espace de détente.'],
+['06 — CHAMBRE 1','Une suite au calme.','Entrez dans la première chambre et découvrez le lit et son mobilier.'],
+['07 — CHAMBRE 2','Un autre espace nuit.','Visitez la deuxième chambre, aménagée dans le même esprit contemporain.'],
+['08 — LA CUISINE','Le cœur de la maison.','Explorez la cuisine ouverte et son espace repas.'],
+['09 — VUE INTÉRIEURE','La maison en perspective.','Une vue d’ensemble permet de comprendre la disposition des pièces.']
+];
+let idx;
+if(scroll<.5){
+ const t=scroll/.5;let angle,rad,y;
+ if(t<.34){const q=t/.34;angle=1.05+q*2.2;rad=23-q*3;y=15-q*4}
+ else if(t<.68){const q=(t-.34)/.34;angle=3.25+q*1.65;rad=20-q*4;y=11-q*3}
+ else{const q=(t-.68)/.32;angle=4.9+q*.48;rad=16-q*5;y=8-q*3}
+ desired=new THREE.Vector3(Math.cos(angle)*rad,y,Math.sin(angle)*rad);look=new THREE.Vector3(0,2.5,0);
+ idx=Math.min(3,Math.floor(t*4));
+}else{
+ const t=(scroll-.5)/.5;let cam,aim;
+ if(t<.18){cam=[30,11,18];aim=[30,1.2,0];idx=4}
+ else if(t<.39){cam=[24.5,3.2,8.5];aim=[26.5,1.4,2.0];idx=4}
+ else if(t<.59){cam=[25.5,3.0,8.5];aim=[26.5,1.2,-2.5];idx=5}
+ else if(t<.77){cam=[34.5,3.0,8.5];aim=[33.5,1.2,-2.5];idx=6}
+ else if(t<.92){cam=[36,3.2,8.5];aim=[34.0,1.3,2.3];idx=7}
+ else{cam=[30,10,17];aim=[30,1.2,0];idx=8}
+ desired=new THREE.Vector3(...cam);look=new THREE.Vector3(...aim);
+}
+camera.position.lerp(desired,.075);target.lerp(look,.075);camera.lookAt(target);
+const label=labels[idx];document.querySelector('#sceneNum').textContent=label[0];document.querySelector('#sceneTitle').textContent=label[1];document.querySelector('#sceneDesc').textContent=label[2];document.querySelector('#hint').textContent='FAITES DÉFILER — '+String(idx+1).padStart(2,'0')+' / 09';document.querySelectorAll('.progress i').forEach((e,i)=>e.classList.toggle('active',i===Math.min(3,Math.floor(idx/2.25))));renderer.render(scene,camera);requestAnimationFrame(render)}
 requestAnimationFrame(render);
 document.querySelector('#menu').addEventListener('click',()=>document.querySelector('#nav').classList.toggle('open'));document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('#nav').classList.remove('open')));document.querySelector('#year').textContent=new Date().getFullYear();window.addEventListener('scroll',()=>document.querySelector('#header').classList.toggle('scrolled',scrollY>40),{passive:true});
 </script>
