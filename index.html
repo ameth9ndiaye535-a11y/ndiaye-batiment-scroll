@@ -9,12 +9,12 @@
 :root{--bg:#090909;--ink:#f4f0e7;--muted:#aaa69d;--gold:#c7a66a;--line:#ffffff24;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}
 header{position:fixed;z-index:10;inset:0 0 auto;padding:22px 5vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid transparent;transition:.3s}header.scrolled{background:#080808d9;backdrop-filter:blur(14px);border-color:var(--line)}.brand{font-size:13px;font-weight:700;letter-spacing:.22em}.brand span,.gold{color:var(--gold)}nav{display:flex;gap:30px;font-size:10px;letter-spacing:.17em;text-transform:uppercase}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px}
-.hero{height:100svh;min-height:620px;position:relative;display:flex;align-items:end;padding:0 9vw 11vh;overflow:hidden;background:radial-gradient(ellipse at 70% 35%,#514b3c 0,#1b1a17 35%,#090909 76%)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090909c9,transparent 90%),linear-gradient(0deg,#090909,transparent 55%)}.hero-copy{position:relative;z-index:2;max-width:800px}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}h1{font:clamp(58px,9vw,130px)/.94 var(--serif);font-weight:500;letter-spacing:-.05em;margin:25px 0}.hero p{max-width:440px;color:#d0cbc1;line-height:1.9;font-size:14px}.scroll{margin-top:30px;color:var(--gold);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.hero{height:100svh;min-height:620px;position:relative;display:flex;align-items:end;padding:0 9vw 11vh;overflow:hidden;background:radial-gradient(ellipse at 72% 34%,#766c58 0,#292720 34%,#090909 76%)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090909c9,transparent 90%),linear-gradient(0deg,#090909,transparent 55%)}.hero-copy{position:relative;z-index:2;max-width:800px}.eyebrow{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}h1{font:clamp(58px,9vw,130px)/.94 var(--serif);font-weight:500;letter-spacing:-.05em;margin:25px 0}.hero p{max-width:440px;color:#d0cbc1;line-height:1.9;font-size:14px}.scroll{margin-top:30px;color:var(--gold);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 .intro{padding:120px 10vw;display:grid;grid-template-columns:1fr 1fr;gap:10vw}.intro h2,.section-title{font:clamp(38px,5vw,68px)/1.08 var(--serif);font-weight:500;margin:18px 0}.intro p,.copy{color:var(--muted);font-size:14px;line-height:2}
 .experience{height:600vh;position:relative}.stage{position:sticky;top:0;height:100svh;min-height:570px;background:#111;overflow:hidden}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#050505c9,transparent 75%),linear-gradient(0deg,#0505059c,transparent 55%)}.scene-text{position:absolute;z-index:2;left:9vw;bottom:15%;max-width:470px;pointer-events:none}.scene-text .num{font-size:10px;letter-spacing:.24em;color:var(--gold)}.scene-text h2{font:clamp(42px,6vw,78px)/1 var(--serif);font-weight:500;margin:18px 0}.scene-text p{max-width:390px;color:#d4d0c7;font-size:13px;line-height:1.8}.progress{position:absolute;right:5vw;top:50%;transform:translateY(-50%);display:grid;gap:13px;z-index:3}.progress i{width:3px;height:28px;background:#ffffff55}.progress i.active{height:46px;background:var(--gold)}.hint{position:absolute;right:5vw;bottom:35px;font-size:9px;letter-spacing:.2em;color:#ddd}
 .specs{padding:130px 10vw;display:grid;grid-template-columns:1fr 1fr;gap:10vw;background:#11110f}.specs h2{font:clamp(38px,5vw,65px)/1.08 var(--serif);font-weight:500}.rows{border-top:1px solid var(--line)}.row{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:12px}.row span:first-child{color:var(--muted)}
-.end{min-height:70vh;display:grid;place-content:center;text-align:center;padding:100px 8vw;background:radial-gradient(ellipse at center,#332c20,#090909 65%)}.end h2{font:clamp(48px,8vw,100px)/.98 var(--serif);font-weight:500;margin:25px auto;max-width:900px}.end p{color:var(--muted);line-height:1.8}.end a{display:inline-block;margin-top:22px;border:1px solid var(--gold);padding:17px 25px;color:var(--gold);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
-footer{padding:26px 5vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.end{min-height:70vh;display:grid;place-content:center;text-align:center;padding:100px 8vw;background:radial-gradient(ellipse at center,#332c20,#090909 65%)}.end h2{font:clamp(48px,8vw,100px)/.98 var(--serif);font-weight:500;margin:25px auto;max-width:900px}.end p{color:var(--muted);line-height:1.8}.end a{display:inline-block;margin-top:22px;border:1px solid var(--gold);padding:18px 30px;color:var(--gold);transition:.3s;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+footer{padding:30px 5vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:700px){header{padding:18px 6vw}.menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;padding:22px 6vw;background:#090909;flex-direction:column}nav.open{display:flex}.hero{padding:0 7vw 12vh}.intro,.specs{grid-template-columns:1fr;gap:25px;padding:90px 7vw}.experience{height:520vh}.stage{min-height:540px}.scene-text{left:7vw;right:17vw;bottom:13%}.progress{right:6vw}.hint{right:7vw}.end{padding:90px 7vw}footer{padding:24px 6vw;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -82,6 +82,64 @@ for(let x=-8;x<=8;x+=3.2){cylinder(scene,.7,.8,1.6,x,.65,-7,mat(0x554b3d));cylin
 /* garden lights */
 for(const x of [-5,5]){cylinder(scene,.055,.07,1.2,x,.55,5,gold);const lamp=new THREE.PointLight(0xffd89a,1.2,5);lamp.position.set(x,1.3,5);scene.add(lamp)}
 
+
+/* HIGH-END ARCHITECTURAL DETAIL PASS */
+const limestone=mat(0xc9c0af,.82), charcoal=mat(0x202321,.42,.28), bronze=mat(0x806747,.34,.62), oak=mat(0x65452e,.58), concrete=mat(0xaaa79e,.9), leaf=mat(0x354536,.92), leafLight=mat(0x61704f,.88), upholstery=mat(0xb9ad9b,.94), marble=mat(0xd8d2c6,.28,.08);
+/* precision stone portal and vertical brise-soleil */
+cube(building,2.65,5.85,.32,-3.05,3.0,3.31,limestone);
+cube(building,.18,5.3,.38,-4.38,3.05,3.42,charcoal);
+for(let x=2.8;x<=4.25;x+=.28){
+ cube(building,.075,2.55,.14,x,1.43,3.43,bronze);
+ cube(building,.075,2.55,.14,x,1.43,3.43,oak);
+}
+/* slim shadow gaps and facade reveals */
+for(let y of [3.62,6.2])cube(building,9.15,.045,.04,0,y,3.58,charcoal);
+for(let x of [-3.95,-1.9,.15,2.2,4.25])cube(building,.035,2.6,.045,x,1.78,3.39,bronze);
+/* deeper window reveals, sill details and mullions */
+for(let x of [-3.05,-1,1.05,3.1]){
+ cube(building,1.5,.09,.22,x,.58,3.39,limestone);
+ cube(building,1.5,.07,.22,x,2.93,3.39,limestone);
+ cube(building,.045,2.3,.12,x,1.75,3.43,charcoal);
+}
+for(let x of [-1.55,.7,2.95]){
+ cube(building,1.7,.07,.18,x,5.75,2.78,limestone);
+ cube(building,.045,1.85,.12,x,4.75,2.75,charcoal);
+}
+/* floating entry canopy and warm recessed soffit */
+cube(building,3.0,.16,1.55,-.6,2.95,4.0,charcoal);
+cube(building,2.72,.045,1.3,-.6,2.84,4.0,mat(0xd1b98d,.55));
+for(let x of [-1.55,-.75,.05,.85]){const spot=new THREE.PointLight(0xffd7a0,.65,3);spot.position.set(x,2.75,4.1);building.add(spot)}
+/* balcony planters, slim metal handrail and vertical posts */
+cube(building,1.35,.42,.55,-2.2,3.92,3.78,mat(0x4b5140));
+for(let x=-2.75;x<-1.5;x+=.24){const shrub=cylinder(building,.11,.16,.35,x,4.28,3.78,leafLight);shrub.scale.set(1,1.1,1)}
+for(let x=-2.7;x<4.7;x+=.75)cube(building,.035,.6,.045,x,3.92,4.43,charcoal);
+/* terrace pergola slats and timber soffit */
+for(let z=-3.55;z<-1.75;z+=.32)cube(building,3.35,.07,.11,5.7,2.77,z,oak);
+cube(building,3.5,.08,2.15,5.7,2.61,-2.75,wood);
+/* entry stair and stone stepping path */
+for(let i=0;i<4;i++)cube(scene,2.8,.16,.55,-.6,.08+i*.02,4.9+i*.55,limestone);
+for(let i=0;i<7;i++)cube(scene,.95,.07,.95,-.6,.02,7.5+i*1.15,concrete);
+/* pool coping and deck lines */
+cube(scene,7.1,.16,4.1,0,.0,8.2,limestone);
+cube(scene,6.05,.09,3.25,0,.11,8.2,water);
+for(let x of [-3.6,3.6])cube(scene,.12,.2,4.25,x,.06,8.2,charcoal);
+/* layered planting beds and sculptural ornamental trees */
+for(let x of [-7.2,-5.8,5.8,7.2]){
+ cube(scene,1.15,.22,2.3,x,.02,1.8,mat(0x6d6758));
+ for(let k=0;k<4;k++){
+  const bush=cylinder(scene,.38,.52,.62,x+(k%2)*.38-.18,.42,1.1+Math.floor(k/2)*.85,leafLight);
+  bush.scale.set(1,.82,1);
+ }
+}
+function addTree(x,z,s=1){
+ const trunk=cylinder(scene,.16*s,.23*s,2.4*s,x,1.2*s,z,oak);
+ const crown=new THREE.Mesh(new THREE.IcosahedronGeometry(1.05*s,2),leaf);crown.position.set(x,2.8*s,z);crown.castShadow=true;scene.add(crown);
+ const crown2=new THREE.Mesh(new THREE.IcosahedronGeometry(.72*s,1),leafLight);crown2.position.set(x+.48*s,2.55*s,z+.15*s);crown2.castShadow=true;scene.add(crown2);
+}
+addTree(-10,-3,1.1);addTree(10,-4,1.2);addTree(-9,8,.85);addTree(9,9,.9);
+/* warm bollard lights along the garden route */
+for(let i=0;i<5;i++){const x=-4+i*2;cube(scene,.13,.72,.13,x,.36,5.5,charcoal);const cap=new THREE.Mesh(new THREE.SphereGeometry(.12,16,12),mat(0xffdba2,.25));cap.position.set(x,.78,5.5);scene.add(cap);const glow=new THREE.PointLight(0xffc77b,.38,3.5);glow.position.set(x,.9,5.5);scene.add(glow)}
+
 /* Interior cutaway: an open-front 3D floor plan for an unobstructed virtual visit */
 const inside=new THREE.Group();inside.position.x=30;scene.add(inside);
 const floorMat=mat(0xb9ad99), interiorWall=mat(0xe6dfd1), tile=mat(0x8d918d), sofaMat=mat(0x77766f), fabric=mat(0xd2c8b7), bedMat=mat(0xe8e0d4), woodFloor=mat(0x805f42);
@@ -127,6 +185,40 @@ for(const x of [1.5,3.4,5.3])cube(inside,.06,.5,.75,x,.9,-4.55,dark);
 cube(inside,2.4,.9,.7,4.4,.75,1.05,white);
 cube(inside,2.55,.08,.8,4.4,1.24,1.05,wood);
 for(const x of [3.2,5.5]){cube(inside,.45,.8,.45,x,.65,3.75,wood);cube(inside,.55,.08,.55,x,.95,3.75,fabric)}
+
+/* designer interior finishing: timber wall panels, soft lighting, textiles and decor */
+const linen=mat(0xd8d0c3,.96), walnut=mat(0x4d3828,.56), brass=mat(0xa98754,.3,.72), stone=mat(0xc9c4b9,.32,.08);
+cube(inside,3.4,2.6,.08,-3.45,1.62,-4.72,walnut);
+for(let x=-5.0;x<-1.7;x+=.22)cube(inside,.035,2.45,.035,x,1.65,-4.65,brass);
+cube(inside,2.0,.05,1.3,-3.7,.28,2.3,mat(0x756657));
+for(let x of [-5.1,-3.9,-2.7])cube(inside,.65,.42,.12,x,1.25,3.05,linen);
+cube(inside,.16,1.9,.16,-1.55,1.0,1.5,brass);
+const floorLamp=new THREE.PointLight(0xffd6a1,2.5,5);floorLamp.position.set(-1.55,2.15,1.5);inside.add(floorLamp);
+/* bedroom headboards, layered bedding and bedside pendants */
+for(const x of [-4.35,-2.65,2.6,4.3]){
+ cube(inside,.72,.16,.72,x,.92,-3.62,walnut);
+ cylinder(inside,.035,.035,.52,x,1.42,-3.62,brass);
+ const bulb=new THREE.PointLight(0xffd5a0,.65,2.5);bulb.position.set(x,1.68,-3.62);inside.add(bulb);
+}
+for(const x of [-3.5,3.45]){
+ cube(inside,2.35,.12,1.25,x,.82,-2.35,linen);
+ cube(inside,1.05,.13,.58,x-.55,1.06,-3.0,white);
+ cube(inside,1.05,.13,.58,x+.55,1.06,-3.0,white);
+ cube(inside,2.35,.08,.18,x,1.1,-1.05,walnut);
+}
+/* lounge media wall and contemporary art panels */
+cube(inside,2.7,2.2,.09,-3.4,1.55,-.18,stone);
+cube(inside,1.5,1.0,.055,-3.4,1.8,-.11,mat(0x5e625e,.65));
+cube(inside,.8,.08,.08,-3.4,1.2,-.05,brass);
+/* kitchen island waterfall stone and pendant lights */
+cube(inside,2.7,.1,.9,4.35,1.3,1.05,stone);
+cube(inside,.12,.9,.12,3.2,.75,1.05,walnut);cube(inside,.12,.9,.12,5.5,.75,1.05,walnut);
+for(const x of [3.55,4.35,5.15]){
+ cylinder(inside,.025,.025,.9,x,2.05,1.05,brass);
+ const shade=new THREE.Mesh(new THREE.ConeGeometry(.22,.18,24),brass);shade.position.set(x,1.58,1.05);inside.add(shade);
+ const pl=new THREE.PointLight(0xffd69b,.7,3);pl.position.set(x,1.48,1.05);inside.add(pl);
+}
+
 /* bathroom corner with shower glass and vanity */
 cube(inside,2.4,.04,2.2,5.55,.23,-2.55,tile);
 cube(inside,.05,2.2,2.0,4.35,1.3,-2.55,glass);
